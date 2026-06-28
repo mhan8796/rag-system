@@ -1,0 +1,12 @@
+Acme Analytics is a sample company that builds dashboards for operations teams.
+The support team answers customer questions from 8:00 AM to 6:00 PM Eastern time,
+Monday through Friday. Enterprise customers also receive emergency support on
+weekends.
+
+New employees complete onboarding during their first week. Onboarding includes
+security training, product training, and a short shadowing session with customer
+support.
+
+The company stores customer documents only in encrypted project workspaces.
+Employees should never copy customer data into personal notebooks, unmanaged
+spreadsheets, or public AI tools.

@@ -1,0 +1,9 @@
+The Atlas dashboard refreshes operational metrics every fifteen minutes.
+Users can connect PostgreSQL, Snowflake, BigQuery, and CSV uploads as data
+sources.
+
+Atlas supports role-based access control. Workspace administrators can invite
+new users, assign roles, and revoke access from the settings page.
+
+The product exports charts as PNG images and scheduled reports as PDF files.
+Scheduled reports can be sent daily, weekly, or monthly.
